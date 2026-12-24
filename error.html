@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+  <!-- Bản web: trang mở ra khi app không khởi động được. Thay cho trang cùng tên của bản Android. -->
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Blueroot Toán: chưa mở được</title>
+    <style>
+      @font-face { font-family: 'Nunito'; src: url('fonts/Nunito-Variable.woff2') format('woff2'); font-weight: 200 1000; }
+      html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+      html, body { margin: 0; height: 100%; background: #016beb; }
+      body { display: flex; align-items: center; justify-content: center; font: 600 17px/1.5 'Nunito', sans-serif; color: #0d2b55; }
+      main { display: flex; align-items: center; max-width: 680px; margin: 16px 48px; padding: 20px 28px 20px 20px; background: #fff; border-radius: 28px; }
+      img { width: 132px; height: 132px; margin-right: 20px; flex: none; }
+      h1 { margin: 0 0 6px; font-size: 24px; line-height: 1.25; color: #0050c4; }
+      p, ol { margin: 0 0 8px; }
+      ol { padding-left: 24px; }
+      @media (max-width: 560px) { main { display: block; margin: 16px; padding: 20px; } }
+      small { font-size: 15px; color: #4a6487; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="brand/logo-mark.svg" alt="" />
+      <div>
+        <h1>App chưa mở được</h1>
+        <p>Ba mẹ thử lần lượt nhé:</p>
+        <ol>
+          <li>Đóng hẳn app rồi mở lại, lúc máy có mạng.</li>
+          <li>Cập nhật iPhone: Cài đặt, Cài đặt chung, Cập nhật phần mềm. App cần iOS 18.4 trở lên.</li>
+          <li><a href="./">Chạm vào đây để mở lại</a>.</li>
+        </ol>
+        <small>Bài bé đã học vẫn còn trong máy, đừng xoá biểu tượng app.</small>
+      </div>
+    </main>
+  </body>
+</html>

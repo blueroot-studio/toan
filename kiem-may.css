@@ -1,0 +1,4 @@
+/* Màn báo máy cũ (kiem-may.js). Chỉ dùng cách viết mà Safari cũ hiểu được. */
+.may-cu { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 20; box-sizing: border-box; overflow: auto; padding: 18% 28px 28px; background: #016beb; color: #fff; text-align: center; font: 600 18px/1.5 sans-serif; }
+.may-cu h1 { font-size: 26px; line-height: 1.25; margin: 0 0 12px; }
+.may-cu p { margin: 0 0 10px; }

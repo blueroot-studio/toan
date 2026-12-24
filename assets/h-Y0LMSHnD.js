@@ -1,0 +1,1 @@
+function e(e,t,...n){let r=document.createElement(e);for(let[e,n]of Object.entries(t??{}))n!=null&&n!==!1&&(e===`class`?r.className=n:e.startsWith(`on`)?r.addEventListener(e.slice(2).toLowerCase(),n):e in r&&e!==`list`?r[e]=n:r.setAttribute(e,String(n)));for(let e of n.flat())e&&r.append(e);return r}export{e as t};

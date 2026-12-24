@@ -1,0 +1,1 @@
+import{coiXay as e}from"./coi-xay-CCnrr_3u.js";var t=.63,n={...e,id:`coi-xay-im`,name:`Thung Lũng Cối Xay, cối đứng im`,alive:(n,r,i)=>{e.alive?.(n,r,i),n.live(t).rate=0}};export{n as coiXayIm};
