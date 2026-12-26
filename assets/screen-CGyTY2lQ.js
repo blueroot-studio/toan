@@ -1,0 +1,1 @@
+import{On as e}from"./index-wSk63wZG.js";var t=class extends e{app;constructor(e,t){super({name:`man:${t}`}),this.app=e}prepare(){}enter(){}back(){return!1}resize(e){}diem(e){return null}auto(){}async part(e,t){try{return await t(),!0}catch(t){return console.error(`${this.name}: hỏng ở ${e}`,t),!1}}khoLucDung=``;finished=!1;summary(){return null}};export{t};

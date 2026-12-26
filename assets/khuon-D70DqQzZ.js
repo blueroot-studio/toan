@@ -1,0 +1,1 @@
+import"./index-wSk63wZG.js";var e=e=>e*1.23,t=t=>t+e(t);function n(e){let t=e.left+e.safe.l+20,n=e.right-e.safe.r-20,r=e.safe.t+20,i=e.h-e.safe.b-20;return{l:t,r:n,t:r,b:i,w:n-t,h:i-r,giua:(t+n)/2}}var r=e=>e.t+56,i=(t,n)=>t.b-e(n);function a(e,n=0){let r=e.t+t(56)+22,i=n?e.b-t(n)-22:e.b;return{t:r,b:i,h:i-r}}export{r as a,i,e as n,n as o,a as r,t};

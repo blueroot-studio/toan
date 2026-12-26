@@ -1,0 +1,1 @@
+import{lighthouse as e}from"./hai-dang-BvQT5BMJ.js";var t=e(`hai-dang-may`,`Đỉnh Hải Đăng giữa biển mây, phố sau lưng, đèn đang sáng`,!0,!0);export{t as haiDangMay};
